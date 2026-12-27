@@ -10,7 +10,7 @@ Today I advise financial institutions on what to build, buy or deliver with part
 
 ## Leadership and impact
 
-**[~AED 2.3B in estimated disbursements](https://prayush-gupta.github.io/#estimate)** across EDB and Pine Labs. EDB accounted for AED 2.25B+ over 2.5 years at AED 900M+ annually. The remaining estimate assumes AED 5M per month over 10 months at Pine Labs. At Pine Labs, we underwrote **150,000+ merchants**. I have also advised **10+ financial institutions and fintechs** on AI strategy.
+**[AED 2B+ in cumulative disbursements](https://prayush-gupta.github.io/#estimate)**, conservatively estimated from AED 900M+ annually over 2.5 years at EDB alone. At Pine Labs, we underwrote **150,000+ merchants**. I have also advised **10+ financial institutions and fintechs** on AI strategy.
 
 - **Banking product delivery · Emirates Development Bank** — Led the EDB360 launch with a 42-person team. We onboarded 1,200+ businesses in three months. I also owned SME lending products that reached AED 900M+ in annual deployment.
 - **Data strategy and governance · EDB and Wio** — Built self-service analytics at Wio. At EDB, I worked with IT to define data models, data flows and governance for product KPIs and regulatory reporting.
