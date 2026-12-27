@@ -2,7 +2,7 @@
 
 **Data & AI leadership · Financial services · Dubai**
 
-As fractional Head of Data & AI at Nodalera, I build AI agents for private credit analysis. My 11+ years in financial services include roles as Head of Analytics at Wio Bank and VP of Product at Emirates Development Bank.
+As fractional Head of Data & AI at Nodalera, I build AI agents for private credit analysis. I’ve advised 10+ financial institutions and fintechs on AI strategy. My 11+ years in financial services include roles as Head of Analytics at Wio Bank and VP of Product at Emirates Development Bank.
 
 - **Applied AI** — Led a credit proposal pilot that saved 20+ hours per proposal. Spent 500+ hours evaluating financial reasoning for two AI labs.
 - **Data science** — Built TransUnion CIBIL’s new-to-credit scorecard, used to assess **1.5M+ loan applications monthly** (18M+ annualized).
