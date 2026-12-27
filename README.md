@@ -2,7 +2,7 @@
 
 **Data & AI leader in financial services · Independent AI consultant · Dubai, UAE**
 
-I’ve spent 11+ years building credit models, leading analytics and launching banking products. As Head of Analytics at Wio Bank and later VP of Product at Emirates Development Bank, I worked across the full decision chain, from how teams define a metric to how a customer gets approved.
+In 11+ years in financial services, I’ve helped launch **2 digital banks and 2 lending businesses from scratch**. As Head of Analytics at Wio Bank, I led the development of a lending platform for 6+ retail and SME products. As VP of Product at Emirates Development Bank, I led the launch of EDB360.
 
 Today I advise financial institutions on what to build, buy or deliver with partners. I’m building AI agents for private credit analysis and have spent 500+ hours designing evaluation rubrics and assessing financial reasoning for two AI labs.
 
