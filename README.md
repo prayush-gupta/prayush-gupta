@@ -10,12 +10,12 @@ Today I advise financial institutions on what to build, buy or deliver with part
 
 ## Leadership and impact
 
-**[AED 2B+ in cumulative disbursements](https://prayush-gupta.github.io/#estimate)**, conservatively estimated from AED 900M+ annually over 2.5 years at EDB alone. At Pine Labs, we supported an estimated **150,000+ loan applications**, counting one per merchant underwritten. I have also advised **10+ financial institutions and fintechs** on AI strategy.
+**[AED 2B+ in cumulative disbursements](https://prayush-gupta.github.io/#estimate)**, conservatively estimated from AED 900M+ annually over 2.5 years at EDB alone. My TransUnion CIBIL scorecard supported **18M+ loan applications at an annualized rate**. At Pine Labs, we underwrote 150,000+ merchants. I have also advised **10+ financial institutions and fintechs** on AI strategy.
 
 - **Banking product delivery · Emirates Development Bank** — Led the EDB360 launch with a 42-person team. We onboarded 1,200+ businesses in three months. I also owned SME lending products that reached AED 900M+ in annual deployment.
 - **Data strategy and governance · EDB and Wio** — Built self-service analytics at Wio. At EDB, I worked with IT to define data models, data flows and governance for product KPIs and regulatory reporting.
 - **Applied AI · EDB** — Led a voice support proof of concept that exceeded 98% accuracy on roughly 1,000 test questions. A separate credit proposal pilot with the risk team saved 20+ hours per proposal.
-- **Machine learning · TransUnion CIBIL** — Shipped a score for people new to credit that reached 1.5M+ monthly users and increased revenue by 20%.
+- **Machine learning · TransUnion CIBIL** — Built and shipped a new-to-credit scorecard that scored 1.5M+ loan applications per month and increased revenue by 20%.
 
 ## Independent projects
 
