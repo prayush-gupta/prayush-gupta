@@ -2,7 +2,7 @@
 
 **Data & AI leadership · Financial services · Dubai**
 
-I advise banks on AI strategy and build AI agents for private credit. My 11+ years in financial services include roles as Head of Analytics at Wio Bank and VP of Product at Emirates Development Bank.
+As fractional Head of Data & AI at Nodalera, I build AI agents for private credit analysis. My 11+ years in financial services include roles as Head of Analytics at Wio Bank and VP of Product at Emirates Development Bank.
 
 - **Applied AI** — Led a credit proposal pilot that saved 20+ hours per proposal. Spent 500+ hours evaluating financial reasoning for two AI labs.
 - **Data science** — Built TransUnion CIBIL’s new-to-credit scorecard, used to assess **1.5M+ loan applications monthly** (18M+ annualized).
@@ -16,4 +16,4 @@ I also helped launch **2 digital banks and 2 lending businesses** from scratch.
 [Risk Modeling Studio](https://github.com/prayush-gupta/Risk-Modeler) · Model validation and drift monitoring<br>
 [Auto-PM](https://github.com/prayush-gupta/auto-pm) · AI agents with human approval gates
 
-[**Explore all seven projects and career highlights →**](https://prayush-gupta.github.io/) · [LinkedIn](https://www.linkedin.com/in/prayushgupta/)
+[**Explore all seven projects →**](https://prayush-gupta.github.io/) · [LinkedIn](https://www.linkedin.com/in/prayushgupta/)
