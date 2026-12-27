@@ -10,6 +10,8 @@ Today I advise financial institutions on what to build, buy or deliver with part
 
 ## Leadership and impact
 
+**[~AED 1.2B in estimated disbursements](https://prayush-gupta.github.io/#estimate)** across EDB and Pine Labs, assuming volumes grew evenly from zero to the reported pace over each tenure. At Pine Labs, we underwrote **150,000+ merchants**. I have also advised **10+ financial institutions and fintechs** on AI strategy.
+
 - **Banking product delivery · Emirates Development Bank** — Led the EDB360 launch with a 42-person team. We onboarded 1,200+ businesses in three months. I also owned SME lending products that reached AED 900M+ in annual deployment.
 - **Data strategy and governance · EDB and Wio** — Built self-service analytics at Wio. At EDB, I worked with IT to define data models, data flows and governance for product KPIs and regulatory reporting.
 - **Applied AI · EDB** — Led a voice support proof of concept that exceeded 98% accuracy on roughly 1,000 test questions. A separate credit proposal pilot with the risk team saved 20+ hours per proposal.
@@ -25,4 +27,3 @@ Today I advise financial institutions on what to build, buy or deliver with part
 | **Consumer finance** | [Grove](https://github.com/prayush-gupta/Grove) helps UAE savers compare returns against cash access needs and explore card rewards across web and mobile. | [Try a sample wallet](https://prayush-gupta.github.io/Grove/#mobile) |
 
 Also on GitHub · [Deckmaker — editable presentations with local AI](https://github.com/prayush-gupta/ppt-maker) · [Word Guess — browser and Python game](https://github.com/prayush-gupta/Word-Guess)
-
